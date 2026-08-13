@@ -73,7 +73,7 @@ class ch1115(device):
 
     def __init__(self, serial_interface=None, width=128, height=64,
                  rotate=0, **kwargs):
-        # Re-use the SSD1306 command set – CH1115 is largely compatible
+        # Re-use the SSD1306 command set 	6 CH1115 is largely compatible
         super(ch1115, self).__init__(luma.oled.const.ssd1306, serial_interface)
         # 1-bit monochrome
         self.capabilities(width, height, rotate, mode="1")
